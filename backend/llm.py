@@ -36,10 +36,10 @@ Recommended meal: {top_meal['name']}
 
 Score breakdown (0-100 each):
 - Protein fit: {breakdown['protein_fit']}
+- Calorie fit: {breakdown['calorie_fit']}
 - Cost efficiency: {breakdown['cost_efficiency']}
 - Ingredient match: {breakdown['ingredient_match']}
 - Time fit: {breakdown['time_fit']}
-- Goal alignment: {breakdown['goal_alignment']}
 - Overall score: {top_meal['score']}/100
 
 Write a 3-4 sentence explanation of why this meal is the best choice right now for this user. Reference specific numbers naturally (protein remaining, cost, ingredients they already have). Do not use markdown formatting. Do not repeat the score breakdown as a list - weave it into natural sentences."""
